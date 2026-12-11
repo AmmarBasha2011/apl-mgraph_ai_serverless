@@ -1,0 +1,20 @@
+{
+  "name": "mgraph_ai_serverless",
+  "package": "mgraph_ai_serverless",
+  "version": "1.0.0",
+  "title": "مكتبة mgraph_ai_serverless للغة APL",
+  "description": "مكتبة mgraph_ai_serverless للغة APL. كلمات عربية للغة APL تلف حزمة mgraph_ai_serverless.",
+  "entry": "mgraph_ai_serverless_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mgraph_ai_serverless"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mgraph_ai_serverless"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mgraph_ai_serverless"
+}
